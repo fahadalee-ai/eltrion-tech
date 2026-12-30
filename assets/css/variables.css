@@ -1,0 +1,68 @@
+/* ==========================================================================
+   ELTRION TECH — Brand Variables & Design Tokens
+   Tagline: Engineering Smarter Industry.
+   Strictly uses the 5 approved brand colors.
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette (DO NOT add other brand colors) */
+  --navy: #14243A;
+  --electric: #168BCB;
+  --cyan: #48B8EE;
+  --white-industrial: #F2F4F7;
+  --steel: #8994A3;
+
+  /* Neutrals derived strictly from brand palette / pure white for surface contrast */
+  --surface-white: #FFFFFF;
+  --navy-rgb: 20, 36, 58;
+  --electric-rgb: 22, 139, 203;
+  --cyan-rgb: 72, 184, 238;
+  --white-industrial-rgb: 242, 244, 247;
+  --steel-rgb: 137, 148, 163;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --line-height-body: 1.65;
+  --measure: 68ch;
+
+  /* Radii & Spacing */
+  --radius-sm: 4px;
+  --radius-md: 8px;        /* Standard brand corner radius */
+  --radius-lg: 12px;
+  --section-pad-y: 5.5rem;
+  --section-pad-y-sm: 3.5rem;
+
+  /* Borders & Blueprint Lines */
+  --border-light: rgba(var(--steel-rgb), 0.35);
+  --border-dark: rgba(var(--steel-rgb), 0.28);
+  --grid-line-light: rgba(var(--steel-rgb), 0.14);
+  --grid-line-dark: rgba(var(--cyan-rgb), 0.08);
+
+  /* Elevation (using navy tint only) */
+  --shadow-sm: 0 2px 8px rgba(var(--navy-rgb), 0.06);
+  --shadow-md: 0 10px 28px rgba(var(--navy-rgb), 0.10);
+  --shadow-lg: 0 20px 48px rgba(var(--navy-rgb), 0.16);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.2s var(--ease-out);
+  --transition-base: 0.35s var(--ease-out);
+  --transition-slow: 0.6s var(--ease-out);
+
+  /* Layout Heights */
+  --topbar-height: 40px;
+  --header-height: 78px;
+  --mobile-bar-height: 60px;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 1020;
+  --z-megamenu: 1030;
+  --z-floating: 1040;
+  --z-mobile-bar: 1045;
+  --z-offcanvas: 1055;
+  --z-skip: 2000;
+}

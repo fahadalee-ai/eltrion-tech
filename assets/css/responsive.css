@@ -1,0 +1,157 @@
+/* ==========================================================================
+   ELTRION TECH — Responsive Breakpoints
+   Tested at: 360px, 576px, 768px, 992px, 1200px, 1440px
+   ========================================================================== */
+
+/* Large desktops (1200px+) */
+@media (min-width: 1200px) {
+  .site-nav .nav-link {
+    padding: 0.65rem 0.85rem !important;
+  }
+}
+
+/* Laptops & tablets landscape (992px - 1199px) */
+@media (max-width: 1199.98px) {
+  .site-nav .nav-link {
+    font-size: 0.88rem;
+    padding: 0.6rem 0.55rem !important;
+  }
+
+  .brand-logo img {
+    height: 38px;
+  }
+}
+
+/* Tablet & below (< 992px) */
+@media (max-width: 991.98px) {
+  :root {
+    --section-pad-y: 4rem;
+    --section-pad-y-sm: 2.75rem;
+  }
+
+  .top-bar {
+    display: none;
+  }
+
+  .site-header .navbar {
+    min-height: 68px;
+  }
+
+  .angled-top {
+    clip-path: polygon(0 18px, 100% 0, 100% 100%, 0 100%);
+    margin-top: -18px;
+    padding-top: calc(var(--section-pad-y) + 18px);
+  }
+
+  .angled-bottom {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 18px), 0 100%);
+    padding-bottom: calc(var(--section-pad-y) + 18px);
+  }
+}
+
+/* Mobile (< 768px) */
+@media (max-width: 767.98px) {
+  body {
+    padding-bottom: var(--mobile-bar-height);
+  }
+
+  .mobile-bottom-bar {
+    display: flex;
+  }
+
+  .floating-actions {
+    bottom: calc(var(--mobile-bar-height) + 1rem);
+    right: 0.9rem;
+  }
+
+  .page-banner {
+    padding: 3.25rem 0 2.75rem;
+  }
+
+  .cta-band {
+    padding: 3.25rem 0;
+  }
+
+  .site-footer {
+    padding-top: 3.25rem;
+  }
+}
+
+/* Small phones (<= 575px) */
+@media (max-width: 575.98px) {
+  :root {
+    --section-pad-y: 3.25rem;
+  }
+
+  .btn-eltrion {
+    width: 100%;
+  }
+
+  .cta-band .d-flex,
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   Mobile & Tablet Horizontal Swipe Sliders (keeps desktop grid intact)
+   Used on index.html: Core Divisions, Industries Served, Sample Solutions
+   ========================================================================== */
+.mobile-slider-hint {
+  display: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--electric);
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+  .mobile-slider-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .row.mobile-slider {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin-left: 0;
+    margin-right: 0;
+    padding-bottom: 1rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--electric) rgba(var(--steel-rgb), 0.2);
+  }
+
+  .row.mobile-slider::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .row.mobile-slider::-webkit-scrollbar-track {
+    background: rgba(var(--steel-rgb), 0.2);
+    border-radius: 3px;
+  }
+
+  .row.mobile-slider::-webkit-scrollbar-thumb {
+    background-color: var(--electric);
+    border-radius: 3px;
+  }
+
+  .row.mobile-slider > [class*="col-"] {
+    flex: 0 0 46%;
+    max-width: 46%;
+    scroll-snap-align: start;
+    padding-left: 0;
+    padding-right: 0.75rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .row.mobile-slider > [class*="col-"] {
+    flex: 0 0 84%;
+    max-width: 84%;
+    padding-right: 0.75rem;
+  }
+}

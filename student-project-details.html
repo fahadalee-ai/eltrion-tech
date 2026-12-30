@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Project Plan | ELTRION TECH</title>
+  <meta name="description" content="Detailed capstone project plan, block diagram, bill of materials, learning outcomes, week-by-week timeline, and mentoring support for US engineering students." />
+  <meta property="og:title" content="Student Project Plan | ELTRION TECH" />
+  <meta property="og:description" content="Turn your university or college engineering capstone idea into working hardware with ELTRION TECH." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="[DOMAIN]/student-project-details.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar d-none d-lg-block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center" style="min-height: 40px;">
+        <div class="d-flex align-items-center gap-4">
+          <a href="tel:[PHONE]"><i class="bi bi-telephone" aria-hidden="true"></i><span>[PHONE]</span></a>
+          <a href="mailto:[EMAIL]"><i class="bi bi-envelope" aria-hidden="true"></i><span>[EMAIL]</span></a>
+          <span class="d-inline-flex align-items-center gap-2"><i class="bi bi-geo-alt" aria-hidden="true"></i>Serving the United States</span>
+        </div>
+        <div class="d-flex align-items-center gap-2 top-bar-social" aria-label="Social media links">
+          <a href="contact.html" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="contact.html" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          <a href="contact.html" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+        <a class="brand-logo" href="index.html" aria-label="ELTRION TECH Home">
+          <img src="assets/images/logo/logo-w.png" alt="ELTRION TECH logo" width="160" height="44" />
+        </a>
+
+        <button class="navbar-toggler-eltrion d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-controls="mobileNav" aria-label="Open menu">
+          <i class="bi bi-list fs-4" aria-hidden="true"></i>
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex">
+          <ul class="navbar-nav site-nav mx-auto align-items-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item dropdown nav-item-mega">
+              <a class="nav-link dropdown-toggle" href="solutions.html" data-nav-solutions role="button" data-bs-toggle="dropdown" aria-expanded="false">Solutions</a>
+              <div class="dropdown-menu mega-menu">
+                <div class="container">
+                  <div class="row g-3">
+                    <div class="col-lg-4">
+                      <a class="mega-card" href="industrial-automation.html">
+                        <span class="mega-card-num">[01]</span>
+                        <span class="mega-card-title">Industrial Automation</span>
+                        <p class="mega-card-desc">PLCs, HMIs, VFDs, sensors, motor control, and process automation.</p>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <a class="mega-card" href="electrical-control-systems.html">
+                        <span class="mega-card-num">[02]</span>
+                        <span class="mega-card-title">Electrical &amp; Control Systems</span>
+                        <p class="mega-card-desc">Custom control panel design, assembly, wiring, MCC and VFD panels.</p>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <a class="mega-card" href="electronics-embedded.html">
+                        <span class="mega-card-num">[03]</span>
+                        <span class="mega-card-title">Electronics &amp; Embedded</span>
+                        <p class="mega-card-desc">Microcontrollers, PCB prototyping, firmware, and components.</p>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <a class="mega-card" href="iot-smart-technology.html">
+                        <span class="mega-card-num">[04]</span>
+                        <span class="mega-card-title">IoT &amp; Smart Technology</span>
+                        <p class="mega-card-desc">Industrial gateways, remote monitoring, dashboards, and alerts.</p>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <a class="mega-card" href="engineering-services.html">
+                        <span class="mega-card-num">[05]</span>
+                        <span class="mega-card-title">Engineering Services</span>
+                        <p class="mega-card-desc">Troubleshooting, upgrades, diagnostics, repair, and maintenance.</p>
+                      </a>
+                    </div>
+                    <div class="col-lg-4">
+                      <a class="mega-card bg-navy border-0" href="solutions.html">
+                        <span class="mega-card-num text-cyan-accent">OVERVIEW</span>
+                        <span class="mega-card-title text-industrial">Compare All Five Divisions</span>
+                        <p class="mega-card-desc text-industrial">Find out which engineering division solves your challenge.</p>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="industries.html">Industries</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="student-projects.html">Student Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="resources.html">Resources</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn-eltrion btn-eltrion-electric ms-lg-3" href="request-quote.html">Request a Quote</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end offcanvas-eltrion" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+    <div class="offcanvas-header">
+      <a class="brand-logo" href="index.html" id="mobileNavLabel">
+        <img src="assets/images/logo/logo-w.png" alt="ELTRION TECH logo" width="140" height="38" />
+      </a>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <nav aria-label="Mobile navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" data-bs-toggle="collapse" href="#mobileSolutions" role="button" aria-expanded="false" aria-controls="mobileSolutions">
+          <span>Solutions</span><i class="bi bi-chevron-down" aria-hidden="true"></i>
+        </a>
+        <div class="collapse offcanvas-submenu" id="mobileSolutions">
+          <a href="solutions.html">All Solutions Overview</a>
+          <a href="industrial-automation.html">[01] Industrial Automation</a>
+          <a href="electrical-control-systems.html">[02] Electrical &amp; Control Systems</a>
+          <a href="electronics-embedded.html">[03] Electronics &amp; Embedded</a>
+          <a href="iot-smart-technology.html">[04] IoT &amp; Smart Technology</a>
+          <a href="engineering-services.html">[05] Engineering Services</a>
+        </div>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link" href="industries.html">Industries</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="student-projects.html">Student Projects</a>
+        <a class="nav-link" href="resources.html">Resources</a>
+        <a class="nav-link" href="faq.html">FAQ</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+      <div class="mt-4 d-grid gap-2">
+        <a class="btn-eltrion btn-eltrion-electric" href="request-quote.html">Request a Quote</a>
+        <a class="btn-eltrion btn-eltrion-outline-light" href="service-request.html">Request a Repair</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="student-projects.html">Student Projects</a></li>
+            <li class="breadcrumb-item active" aria-current="page" id="stCrumb">Project Plan</li>
+          </ol>
+        </nav>
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          <span class="badge bg-info text-dark fw-bold px-3 py-2" id="stCat">Industrial Automation</span>
+          <span class="badge border border-light text-industrial px-3 py-2" id="stDiff">Intermediate</span>
+          <span class="badge border border-light text-industrial px-3 py-2" id="stDur">6–8 weeks</span>
+        </div>
+        <h1 id="stTitle" class="mb-3">PLC Conveyor Sorter</h1>
+        <p class="lead mb-0" id="stSummary" style="max-width: 68ch; color: var(--white-industrial); opacity: 0.92;">
+          Structured capstone project blueprint with block diagram, component BOM, timeline, and engineering support options.
+        </p>
+      </div>
+    </section>
+
+    <!-- At-a-Glance Summary Bar -->
+    <section class="bg-surface border-bottom py-4">
+      <div class="container">
+        <div class="row g-3 text-center text-md-start">
+          <div class="col-6 col-lg-3">
+            <div class="small text-uppercase fw-bold" style="color: var(--steel);">Category</div>
+            <div class="fw-bold fs-6" id="metaCat">Industrial Automation</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="small text-uppercase fw-bold" style="color: var(--steel);">Difficulty Level</div>
+            <div class="fw-bold fs-6" id="metaDiff">Intermediate</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="small text-uppercase fw-bold" style="color: var(--steel);">Est. Duration</div>
+            <div class="fw-bold fs-6" id="metaDur">6–8 weeks</div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="small text-uppercase fw-bold" style="color: var(--steel);">Support Tracks</div>
+            <div class="fw-bold fs-6 text-electric">3 Flexible Options</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Two-Column Content -->
+    <section class="section-pad bg-industrial blueprint-light">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <!-- Left Column -->
+          <div class="col-lg-8">
+            <div class="placeholder-media has-img rounded-3 shadow-sm mb-4" style="aspect-ratio: 16/8;"><img src="assets/images/students/student-plc.jpg" alt="Student capstone project" width="1200" height="800" id="stImg" /></div>
+
+            <!-- 01 Overview -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">01 — Overview</span>
+              <h2 class="h4 mb-3">Why This Project Stands Out</h2>
+              <p class="mb-0" id="stOverview"></p>
+            </div>
+
+            <!-- 02 Block Diagram -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">02 — System Architecture</span>
+              <h2 class="h4 mb-4">Hardware &amp; Signal Block Diagram</h2>
+              <div class="row g-3 text-center align-items-center" id="stFlow"></div>
+            </div>
+
+            <!-- 03 BOM Table -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">03 — Bill of Materials</span>
+              <h2 class="h4 mb-3">Recommended Core Components</h2>
+              <div class="table-responsive">
+                <table class="table table-bordered align-middle mb-0 small">
+                  <thead class="table-dark">
+                    <tr><th scope="col">Component</th><th scope="col">Subsystem</th><th scope="col">Role / Notes</th></tr>
+                  </thead>
+                  <tbody id="stBom"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 04 Learning Outcomes -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">04 — Skills Built</span>
+              <h2 class="h4 mb-3">Key Learning Outcomes</h2>
+              <ul class="list-unstyled small mb-0" id="stOutcomes"></ul>
+            </div>
+
+            <!-- 05 Timeline -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">05 — Suggested Schedule</span>
+              <h2 class="h4 mb-4">Step-by-Step Build Timeline</h2>
+              <div class="d-grid gap-3" id="stTimeline"></div>
+            </div>
+
+            <!-- 06 Deliverables -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">06 — What You Get</span>
+              <h2 class="h4 mb-3">Deliverables &amp; Walkthrough</h2>
+              <div class="row g-3 small">
+                <div class="col-md-6"><div class="p-3 border rounded-3 bg-industrial h-100"><i class="bi bi-file-earmark-code text-electric me-2"></i><strong>Source Code / PLC Logic</strong> — Well-commented, readable, and easy to explain during grading.</div></div>
+                <div class="col-md-6"><div class="p-3 border rounded-3 bg-industrial h-100"><i class="bi bi-diagram-3 text-electric me-2"></i><strong>Wiring &amp; Schematics</strong> — Clear connection diagrams and terminal labels.</div></div>
+                <div class="col-md-6"><div class="p-3 border rounded-3 bg-industrial h-100"><i class="bi bi-list-check text-electric me-2"></i><strong>Verified BOM</strong> — Generic component list sized to your budget.</div></div>
+                <div class="col-md-6"><div class="p-3 border rounded-3 bg-industrial h-100"><i class="bi bi-camera-video text-electric me-2"></i><strong>Walkthrough Session</strong> — Step-by-step explanation so you truly understand the build.</div></div>
+              </div>
+            </div>
+
+            <!-- 07 Student FAQ -->
+            <div class="card-industrial p-4 p-md-5 mb-4">
+              <span class="eyebrow">07 — Common Questions</span>
+              <h2 class="h4 mb-3">Student Project FAQs</h2>
+              <div class="accordion accordion-eltrion" id="stFaq">
+                <div class="accordion-item">
+                  <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#sfaq1" aria-expanded="true">Can my team customize this idea for our course rubric?</button></h3>
+                  <div id="sfaq1" class="accordion-collapse collapse show" data-bs-parent="#stFaq"><div class="accordion-body small">Yes. We tailor components, sensors, and deliverables to match your professor’s requirements and team size.</div></div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sfaq2" aria-expanded="false">Do you support remote mentoring across the US?</button></h3>
+                  <div id="sfaq2" class="accordion-collapse collapse" data-bs-parent="#stFaq"><div class="accordion-body small">Yes. All mentoring check-ins, schematic reviews, and debugging sessions are available nationwide via video call.</div></div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sfaq3" aria-expanded="false">How should I handle academic integrity?</button></h3>
+                  <div id="sfaq3" class="accordion-collapse collapse" data-bs-parent="#stFaq"><div class="accordion-body small">Students are responsible for following their school’s rules on outside assistance and for disclosing support where required.</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="alert alert-light border border-primary mb-4">
+              <strong>Academic Integrity Notice:</strong> Students are responsible for following their school’s rules on outside assistance and for disclosing support where required.
+            </div>
+
+            <!-- 08 Inline Project Inquiry Form -->
+            <div class="card-industrial p-4 p-md-5" id="projectInquiryForm">
+              <span class="eyebrow">08 — Get Started</span>
+              <h2 class="h4 mb-3">Inquire About This Student Project</h2>
+              <form class="needs-validation" data-eltrion-form novalidate>
+                <div class="form-honeypot" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+                <input type="hidden" name="project_title" id="stFormProject" value="PLC Conveyor Sorter" />
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label fw-semibold" for="spdName">Full Name *</label><input type="text" class="form-control" id="spdName" name="name" required /><div class="invalid-feedback">Required.</div></div>
+                  <div class="col-md-6"><label class="form-label fw-semibold" for="spdEmail">University Email *</label><input type="email" class="form-control" id="spdEmail" name="email" required /><div class="invalid-feedback">Required.</div></div>
+                  <div class="col-md-6"><label class="form-label fw-semibold" for="spdSchool">University / College *</label><input type="text" class="form-control" id="spdSchool" name="school" required /><div class="invalid-feedback">Required.</div></div>
+                  <div class="col-md-3"><label class="form-label fw-semibold" for="spdDeadline">Deadline</label><input type="date" class="form-control" id="spdDeadline" name="deadline" /></div>
+                  <div class="col-md-3"><label class="form-label fw-semibold" for="spdGroup">Group Size</label><input type="number" class="form-control" id="spdGroup" name="group_size" min="1" value="1" /></div>
+                  <div class="col-md-6"><label class="form-label fw-semibold" for="spdTrack">Preferred Support Track</label><select class="form-select" id="spdTrack" name="track"><option>Project Kit and Mentoring</option><option>Design and Prototype Support</option><option>Complete Project Development</option></select></div>
+                  <div class="col-md-6"><label class="form-label fw-semibold" for="spdBudget">Budget Range (USD)</label><select class="form-select" id="spdBudget" name="budget"><option>Under $250</option><option>$250 – $500</option><option>$500 – $1,000</option><option>Over $1,000</option></select></div>
+                  <div class="col-12"><label class="form-label fw-semibold" for="spdNotes">Course Requirements &amp; Questions *</label><textarea class="form-control" id="spdNotes" name="idea" rows="3" required></textarea><div class="invalid-feedback">Please share your project requirements.</div></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="spdRules" required /><label class="form-check-label small" for="spdRules">I understand I am responsible for following my school’s rules on outside assistance and disclosing support where required.</label><div class="invalid-feedback">Required.</div></div></div>
+                  <div class="col-12"><button type="submit" class="btn-eltrion btn-eltrion-navy">Send Project Inquiry</button></div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Sticky Sidebar -->
+          <div class="col-lg-4">
+            <div class="position-sticky" style="top: 100px;">
+              <div class="bg-navy text-industrial rounded-3 p-4 mb-4 blueprint-dark shadow">
+                <span class="eyebrow">Ready to Build?</span>
+                <h2 class="h4 text-industrial mb-2">Start This Project With Engineers</h2>
+                <p class="small text-industrial mb-4">
+                  Tell us your school deadline, budget, and group size. We’ll recommend the best support track for you.
+                </p>
+                <div class="d-grid gap-2">
+                  <a href="#projectInquiryForm" class="btn-eltrion btn-eltrion-electric">Start Your Project</a>
+                  <a href="contact.html" class="btn-eltrion btn-eltrion-outline-light">Book a Free Intro Call</a>
+                  <a href="#projectInquiryForm" class="btn-eltrion btn-eltrion-outline-light">Ask About Group Projects</a>
+                </div>
+              </div>
+
+              <div class="card-industrial p-4">
+                <h3 class="h6 text-uppercase fw-bold mb-3" style="letter-spacing: 0.06em;">Three Support Tracks</h3>
+                <div class="small d-grid gap-3">
+                  <div><strong>01. Project Kit &amp; Mentoring</strong><br />BOM guidance, wiring review &amp; check-ins.</div>
+                  <div><strong>02. Design &amp; Prototype Support</strong><br />Schematics, PCB/panel review &amp; debugging.</div>
+                  <div><strong>03. Complete Project Development</strong><br />Working prototype, code, diagrams &amp; walkthrough.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- More Student Projects -->
+    <section class="section-pad bg-surface">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div>
+            <span class="eyebrow">Explore More</span>
+            <h2 class="h3 mb-0">Other Student Project Ideas</h2>
+          </div>
+          <a href="student-projects.html" class="btn-eltrion btn-eltrion-outline-dark">All 12 Student Ideas</a>
+        </div>
+        <div class="row g-4" id="stRelated"></div>
+      </div>
+    </section>
+
+<!-- Shared CTA Band -->
+    <section class="cta-band blueprint-dark">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="eyebrow">Start Your Project</span>
+            <h2 class="mb-3">Have a technical challenge? Let’s engineer the solution.</h2>
+            <p class="mb-0">From industrial control panels and automation upgrades to IoT monitoring and student prototypes, our team is ready to help.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+              <a href="request-quote.html" class="btn-eltrion btn-eltrion-electric">Request a Quote</a>
+              <a href="contact.html" class="btn-eltrion btn-eltrion-outline-light">Book a Consultation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="brand-logo mb-3" href="index.html">
+            <img src="assets/images/logo/logo-w.png" alt="ELTRION TECH logo" width="160" height="44" />
+          </a>
+          <p class="small text-industrial mb-3">
+            Engineering Smarter Industry. Industrial automation, electrical control systems, embedded electronics, IoT monitoring, and engineering support across the United States.
+          </p>
+          <p class="small mb-1"><i class="bi bi-telephone me-2 text-cyan-accent" aria-hidden="true"></i><a href="tel:[PHONE]" class="text-industrial">[PHONE]</a></p>
+          <p class="small mb-1"><i class="bi bi-envelope me-2 text-cyan-accent" aria-hidden="true"></i><a href="mailto:[EMAIL]" class="text-industrial">[EMAIL]</a></p>
+          <p class="small mb-0"><i class="bi bi-geo-alt me-2 text-cyan-accent" aria-hidden="true"></i>[ADDRESS]</p>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h3 class="footer-heading">Divisions</h3>
+          <ul class="footer-links">
+            <li><a href="industrial-automation.html">Industrial Automation</a></li>
+            <li><a href="electrical-control-systems.html">Electrical &amp; Control</a></li>
+            <li><a href="electronics-embedded.html">Electronics &amp; Embedded</a></li>
+            <li><a href="iot-smart-technology.html">IoT &amp; Smart Tech</a></li>
+            <li><a href="engineering-services.html">Engineering Services</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="projects.html">Concept Projects</a></li>
+            <li><a href="student-projects.html">Student Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h3 class="footer-heading">Technical Updates</h3>
+          <p class="small text-industrial mb-3">Subscribe for practical guides on PLCs, VFDs, control panels, and industrial IoT.</p>
+          <form class="footer-newsletter needs-validation" data-eltrion-form novalidate>
+            <div class="form-honeypot" aria-hidden="true">
+              <label for="footerGotcha">Leave this field empty</label>
+              <input type="text" id="footerGotcha" name="_gotcha" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="input-group mb-2">
+              <label for="footerEmail" class="visually-hidden">Email address</label>
+              <input type="email" class="form-control" id="footerEmail" name="email" placeholder="you@company.com" required />
+              <button class="btn-eltrion btn-eltrion-electric" type="submit">Subscribe</button>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="footerConsent" required />
+              <label class="form-check-label small text-industrial" for="footerConsent">
+                I agree to receive updates from ELTRION TECH.
+              </label>
+              <div class="invalid-feedback">Please confirm consent to subscribe.</div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">&copy; <span data-current-year>2026</span> ELTRION TECH. All rights reserved.</p>
+        <div class="d-flex gap-3">
+          <a href="privacy-policy.html" class="text-industrial">Privacy Policy</a>
+          <a href="terms.html" class="text-industrial">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions" aria-label="Quick actions">
+    <a href="contact.html" class="fab-btn" aria-label="Quick inquiry" title="Quick inquiry">
+      <i class="bi bi-chat-dots-fill fs-5" aria-hidden="true"></i>
+    </a>
+    <button type="button" id="backToTop" class="fab-btn fab-back-top" aria-label="Back to top" title="Back to top">
+      <i class="bi bi-arrow-up fs-5" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Bottom Bar -->
+  <div class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="tel:[PHONE]"><i class="bi bi-telephone-fill" aria-hidden="true"></i><span>Call</span></a>
+    <a href="request-quote.html" class="bar-quote"><i class="bi bi-file-earmark-text-fill" aria-hidden="true"></i><span>Get a Quote</span></a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/slider.js" defer></script>
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/filters.js" defer></script>
+  <script>
+    (function () {
+      const data = {"plc-conveyor":{"title":"PLC Conveyor Sorter","cat":"Industrial Automation","diff":"Intermediate","dur":"6–8 weeks","icon":"bi-sliders2","summary":"Automated mini conveyor belt that detects, counts, and sorts parts using a PLC, photoelectric sensors, and a diverter actuator.","overview":"A classic, high-impact capstone project for manufacturing, mechatronics, and electrical engineering students. You will design safe 24V DC control wiring, program structured PLC ladder logic, and test repeatable sorting sequences on a tabletop belt.","flow":["Photoelectric / Prox Sensors","Compact 24V DC PLC","Motor Driver / Relay","Diverter & Indicator Lights"],"bom":[["Compact 16-I/O PLC","Controller","24V DC inputs/outputs with programming port"],["Photoelectric Sensors (×2)","Sensing","Part detection and chute-full interlock"],["DC Gearmotor + Belt Frame","Mechanics","Low-voltage tabletop conveyor drive"],["Solenoid / Servo Diverter","Actuation","Pushes target parts into secondary bin"],["24V DC Power Supply & E-Stop","Safety","Regulated control power with emergency stop"]],"outcomes":["Read and draft 24V DC I/O wiring schematics","Write structured ladder logic with timers and counters","Debounced sensor filtering and jam-detection logic","Safe bench testing and fault-injection documentation"],"timeline":[["Weeks 1–2","Scope & BOM","Finalize belt dimensions, sensor list, and I/O table."],["Weeks 3–4","Wiring & Assembly","Mount DIN-rail components, PSU, E-stop, and sensors."],["Weeks 5–6","PLC Programming","Develop, simulate, and test sorting ladder logic."],["Weeks 7–8","Validation & Demo","Run reliability tests, polish diagrams, and prepare presentation."]]},"vfd-speed":{"title":"VFD Motor Speed Control Bench","cat":"Industrial Automation","diff":"Beginner","dur":"4–6 weeks","icon":"bi-speedometer2","summary":"Hands-on training bench demonstrating variable frequency drive wiring, ramp tuning, direction control, and overload protection.","overview":"Ideal for students learning industrial motor control without building a full machine. The bench lets you safely experiment with acceleration/deceleration ramps, external speed potentiometers, and fault codes.","flow":["Speed Pot / Switches","VFD Drive Parameters","3-Phase AC Motor","Status & Fault Indicators"],"bom":[["Compact AC VFD (0.5–1 HP)","Drive","Scalar/vector speed control with digital keypad"],["3-Phase Induction Motor","Load","Small fractional-HP lab motor"],["Control Switches & 10kΩ Pot","Interface","Start/Stop, Forward/Reverse, and analog speed ref"],["DIN Breaker & Enclosure Base","Protection","Organized, labeled panel mounting"]],"outcomes":["Configure VFD nameplate, ramp, and frequency limits","Compare manual keypad vs. external terminal control","Wire shielded motor leads and proper grounding","Document energy and current draw across speeds"],"timeline":[["Week 1","Design & Sizing","Match motor ratings to VFD and breaker sizing."],["Weeks 2–3","Panel Wiring","Mount hardware, ferrule wires, and label terminals."],["Weeks 4–5","Parameter Setup","Program ramps, jog mode, and analog input scaling."],["Week 6","Testing & Report","Record speed/current data and demo script."]]},"panel-trainer":{"title":"Dual-Motor Control Trainer Panel","cat":"Electrical and Control","diff":"Intermediate","dur":"6 weeks","icon":"bi-lightning-charge","summary":"Clean DIN-rail electrical trainer wired with contactors, overload relays, timers, and interlocking start/stop pushbuttons.","overview":"Demonstrate true industrial panel-building craftsmanship. Students build classic holding circuits, sequential motor starts, and interlock safety logic with full wire numbering.","flow":["Pushbuttons & Selector","Control Relays & Timers","Contactors & Overloads","Motor Load Indicators"],"bom":[["Contactors & Overload Relays (×2)","Power","DIN-rail motor starter pairs"],["On-Delay Timer Relay","Logic","Staggered sequential motor starting"],["Pushbuttons & Pilot Lights","Interface","22mm Start/Stop, E-Stop, and Run/Fault lamps"],["Wire Duct, Ferrules & Terminals","Build","Clean industrial wiring finish"]],"outcomes":["Draw ANSI/IEC-style ladder schematics","Wire latch/seal-in and interlock control circuits","Apply proper wire ferruling and labeling standards","Perform continuity and fault-finding tests"],"timeline":[["Weeks 1–2","Schematics","Draft power and control ladder diagrams."],["Weeks 3–4","Mechanical & Wiring","Layout backplate, wire ducts, and labeled harnesses."],["Week 5","Testing","Verify interlocks, E-stop, and overload trip simulation."],["Week 6","Documentation","Finalize as-built drawings and presentation."]]},"ats-sim":{"title":"Automatic Transfer Switch Simulator","cat":"Electrical and Control","diff":"Advanced","dur":"8 weeks","icon":"bi-arrow-left-right","summary":"Low-voltage simulator showing automatic power source switching between primary utility and backup generator inputs.","overview":"A standout electrical engineering capstone modeling critical backup power logic with phase monitoring, mechanical/electrical interlocks, and timed transfer delays.","flow":["Primary / Backup Monitor","Transfer Control Logic","Interlocked Contactors","Simulated Load Bank"],"bom":[["Phase/Voltage Monitor Relay","Sensing","Detects under-voltage or source loss"],["Mechanically Interlocked Contactors","Switching","Prevents simultaneous back-feeding"],["Timer / Controller Module","Logic","Manages transfer and re-transfer delays"],["Indicator Lamps & Test Switches","Interface","Simulates utility outage and recovery"]],"outcomes":["Design fail-safe electrical and mechanical interlocks","Model transfer delay timing and brownout detection","Build clear fault simulation test cases","Document safety procedures for backup systems"],"timeline":[["Weeks 1–2","System Design","Define transfer sequence and interlock truth table."],["Weeks 3–5","Panel Build","Assemble interlocked contactors and monitoring relays."],["Weeks 6–7","Fault Simulation","Test outage, flicker, and recovery scenarios."],["Week 8","Final Review","Deliver schematics, video test log, and walkthrough."]]},"psu-bench":{"title":"Adjustable Regulated Bench Power Supply","cat":"Electronics","diff":"Beginner","dur":"4 weeks","icon":"bi-battery-charging","summary":"Compact adjustable DC power supply featuring voltage/current readout, short-circuit protection, and thermal heat sinking.","overview":"Every electronics engineer needs to master power regulation. This project walks you from transformer/DC input to clean, low-ripple regulated output in a finished enclosure.","flow":["Input Power / Protection","Regulator Stage","Heat Sink & Filtering","Output Meter & Terminals"],"bom":[["Adjustable Regulator / Buck Module","Power","Variable voltage output with current limit"],["Digital V/A Panel Meter","Display","Live output voltage and current readout"],["Heat Sink & Banana Jacks","Hardware","Thermal dissipation and safe test connections"],["Fuse Holder & Enclosure","Safety","Protected housing with power switch"]],"outcomes":["Calculate power dissipation and heat-sink needs","Measure output ripple and load regulation","Practice clean soldering and enclosure wiring","Verify current-limiting protection safely"],"timeline":[["Week 1","Calculations","Size input source, capacitors, and heat sink."],["Week 2","Assembly","Build regulator stage and panel-mount controls."],["Week 3","Bench Testing","Test across no-load, half-load, and full-load."],["Week 4","Enclosure & Report","Finalize housing and measured test graphs."]]},"pcb-sensor":{"title":"Custom PCB Air Quality Monitor","cat":"Electronics","diff":"Intermediate","dur":"6–8 weeks","icon":"bi-grid-3x3-gap","summary":"Two-layer custom PCB integrating environmental air sensors, an OLED readout, and USB-C power regulation.","overview":"Gain real end-to-end PCB engineering experience—from KiCad schematic capture and layout rules to soldering, bring-up, and sensor calibration.","flow":["Air & Temp Sensors","Custom 2-Layer PCB","MCU Firmware","OLED Display / Logging"],"bom":[["Custom 2-Layer PCB (KiCad)","Hardware","Dedicated power plane and clean I2C routing"],["Gas / Particulate Sensor","Sensing","Measures indoor air quality indicators"],["Microcontroller Module","Compute","Reads sensors and drives display"],["0.96\" OLED Display","Interface","Shows real-time readings and alerts"]],"outcomes":["Complete schematic capture and ERC/DRC checks in KiCad","Generate Gerber, drill, and BOM fabrication packages","Debug hardware bring-up with a multimeter/oscilloscope","Calibrate sensor output against reference conditions"],"timeline":[["Weeks 1–2","Schematic","Select parts, design power stage, and verify pinouts."],["Weeks 3–4","PCB Layout","Route 2-layer board, add test points, order PCBs."],["Weeks 5–6","Bring-Up & Code","Solder board, verify rails, and flash firmware."],["Weeks 7–8","Calibration & Demo","Log 24-hour readings and finalize enclosure."]]},"stm32-motor":{"title":"STM32 Closed-Loop DC Motor Controller","cat":"Embedded Systems","diff":"Advanced","dur":"8–10 weeks","icon":"bi-cpu","summary":"Closed-loop PID speed and position control of a DC motor using an STM32 microcontroller and quadrature encoder.","overview":"An impressive embedded systems capstone demonstrating real-time hardware timers, interrupt-driven encoder decoding, PWM generation, and digital PID tuning.","flow":["Quadrature Encoder","STM32 PID Timer Loop","H-Bridge PWM Driver","DC Motor Output"],"bom":[["STM32 Development Board","Compute","Hardware timer peripherals for encoder & PWM"],["DC Gearmotor + Encoder","Actuation","High-resolution feedback for closed-loop control"],["H-Bridge Motor Driver","Power","Bidirectional PWM drive with current protection"],["Serial Telemetry Link","Debug","Live step-response plotting on PC"]],"outcomes":["Configure hardware timers for quadrature encoder reading","Implement discrete PID control in C/C++","Plot step response, overshoot, and settling time","Compare open-loop vs. closed-loop disturbances"],"timeline":[["Weeks 1–2","Architecture","Select STM32 timers, driver, and power supply."],["Weeks 3–4","Open-Loop Test","Verify PWM drive and encoder tick direction."],["Weeks 5–7","PID Firmware","Code, tune Kp/Ki/Kd, and plot step response."],["Weeks 8–10","Load Testing","Document disturbance rejection and final report."]]},"rfid-access":{"title":"RFID Lab Access Control System","cat":"Embedded Systems","diff":"Beginner","dur":"4–5 weeks","icon":"bi-person-badge","summary":"Compact embedded access controller with RFID card scanning, status LEDs, buzzer feedback, and relay-driven lock output.","overview":"A clean, practical introduction to SPI communications, non-volatile card lists, and safe relay isolation for inductive door lock loads.","flow":["RFID Card Reader","Microcontroller Check","Isolated Relay Driver","Electric Lock / LED"],"bom":[["RFID Reader Module (13.56MHz)","Sensing","SPI interface for reading card UIDs"],["Microcontroller Board","Compute","Validates authorized IDs and logs access"],["Relay Module + Flyback Diode","Output","Protects MCU from inductive lock spikes"],["LEDs & Piezo Buzzer","Feedback","Clear granted/denied visual and audio cues"]],"outcomes":["Interface SPI peripherals reliably","Store authorized card IDs in flash/EEPROM","Design flyback protection for inductive loads","Build clean state-machine firmware"],"timeline":[["Week 1","Setup","Wire RFID reader and verify UID scanning."],["Weeks 2–3","Firmware","Add whitelist management, lockout timer, and logging."],["Week 4","Lock Integration","Add isolated relay driver and status panel."],["Week 5","Polish & Demo","Package in enclosure and test edge cases."]]},"iot-energy":{"title":"IoT Smart Energy Meter","cat":"IoT","diff":"Intermediate","dur":"6–8 weeks","icon":"bi-lightning","summary":"Connected power monitoring node using a non-invasive CT clamp, ESP32 microcontroller, MQTT telemetry, and live web dashboard.","overview":"Monitor real-time current and estimated power draw on appliances or shop equipment safely without cutting mains wiring.","flow":["Split-Core CT Clamp","ESP32 ADC Sampling","Wi-Fi / MQTT Broker","Live Web Dashboard"],"bom":[["Split-Core Current Transformer","Sensing","Non-invasive AC current sensing"],["ESP32 Dev Board","Compute","Analog sampling and Wi-Fi MQTT publishing"],["Burden & Bias Network","Conditioning","Shifts AC wave safely into ADC range"],["Dashboard / Alert Service","Cloud","Displays kW trends and overload alerts"]],"outcomes":["Condition AC sensor signals for DC microcontrollers","Calculate RMS current and estimated power in firmware","Stream JSON telemetry reliably over MQTT","Design a clear web dashboard with threshold alerts"],"timeline":[["Weeks 1–2","Signal Conditioning","Design safe bias circuit and verify waveform."],["Weeks 3–4","Calibration","Compare readings against a known reference load."],["Weeks 5–6","IoT Pipeline","Publish MQTT data to dashboard with history."],["Weeks 7–8","Enclosure & Demo","Assemble safe housing and run live load demo."]]},"smart-irrigation":{"title":"Automated Smart Irrigation System","cat":"IoT","diff":"Beginner","dur":"4–6 weeks","icon":"bi-droplet-half","summary":"Closed-loop soil moisture monitoring and automated pump control with hysteresis logic and remote status notifications.","overview":"A great first IoT capstone blending environmental sensing, safe relay switching, hysteresis control, and mobile-friendly status alerts.","flow":["Soil Moisture Sensor","ESP32 Control Logic","Relay & Mini Pump","Alerts & Dashboard"],"bom":[["Capacitive Soil Sensor","Sensing","Corrosion-resistant moisture measurement"],["ESP32 Microcontroller","Compute","Runs schedule, hysteresis, and Wi-Fi comms"],["Relay Module + Water Pump","Actuation","Controls irrigation with dry-run timeout"],["Waterproofed Enclosure","Housing","Protects electronics from moisture"]],"outcomes":["Prevent rapid pump cycling using hysteresis bands","Add safety timeouts to prevent over-watering","Send remote notifications when tank is low","Package electronics for damp environments"],"timeline":[["Week 1","Sensor Calibration","Measure dry vs. wet soil ADC readings."],["Weeks 2–3","Pump Control","Implement hysteresis and safety timeout logic."],["Weeks 4–5","IoT Dashboard","Add manual override and remote alerts."],["Week 6","Field Test","Run multi-day trial and prepare final report."]]},"vibration-monitor":{"title":"Predictive Vibration Monitor","cat":"IoT","diff":"Advanced","dur":"8–10 weeks","icon":"bi-activity","summary":"Condition-monitoring IoT node sampling 3-axis motor vibration to track RMS trends and flag abnormal mechanical wear.","overview":"Bridge embedded DSP basics with modern industrial predictive maintenance by building a mounted sensor node that logs baseline vs. fault vibration.","flow":["3-Axis MEMS Sensor","ESP32 RMS / FFT","MQTT Telemetry","Condition Alert View"],"bom":[["3-Axis MEMS Accelerometer","Sensing","High-rate digital vibration capture via I2C/SPI"],["ESP32 Dev Board","Compute","Burst sampling and RMS/peak computation"],["Temperature Sensor","Sensing","Optional bearing housing thermal check"],["Rigid Mounting Enclosure","Housing","Couples sensor cleanly to motor frame"]],"outcomes":["Configure accelerometer sampling rates and ranges","Compute RMS vibration and simple frequency peaks","Establish healthy baseline vs. fault thresholds","Present actionable maintenance dashboard views"],"timeline":[["Weeks 1–2","Sensor Bring-Up","Capture raw acceleration bursts at fixed rate."],["Weeks 3–5","Signal Processing","Compute RMS, peak, and basic FFT metrics."],["Weeks 6–8","Dashboard & Alerts","Stream metrics and visualize baseline drift."],["Weeks 9–10","Fault Testing","Compare balanced vs. imbalanced load demo."]]},"pick-place-arm":{"title":"Desktop Pick-and-Place Robotic Arm","cat":"Robotics","diff":"Advanced","dur":"10–12 weeks","icon":"bi-robot","summary":"Multi-axis tabletop robotic arm performing repeatable pick-and-place cycles using servo/stepper control and simple kinematics.","overview":"Combine mechanical assembly, multi-channel motor control, homing switches, and coordinated motion sequences into a show-stopping capstone demo.","flow":["Target Coordinates","Kinematics / MCU","Servo / Stepper Drivers","Gripper & Arm Motion"],"bom":[["MCU Controller Board","Compute","Coordinates multi-axis PWM/step pulses"],["Servos or Stepper Motors","Actuation","Base, shoulder, elbow, and gripper axes"],["Limit / Homing Switches","Sensing","Safe repeatable startup calibration"],["Dedicated 5V/12V Power Supply","Power","High-current supply isolated from logic rail"]],"outcomes":["Size power supplies for peak multi-motor stall currents","Implement homing sequences and soft joint limits","Coordinate smooth interpolated axis motion","Demonstrate repeatable pick-and-place accuracy"],"timeline":[["Weeks 1–3","Frame & Sizing","Assemble arm mechanics and verify joint ranges."],["Weeks 4–6","Wiring & Homing","Build power distribution and limit switch checks."],["Weeks 7–9","Motion Firmware","Program waypoints, kinematics, and gripper logic."],["Weeks 10–12","Accuracy Testing","Run 50-cycle repeatability test and final demo."]]}};
+      const id = new URLSearchParams(window.location.search).get('id');
+      const key = id && data[id] ? id : 'plc-conveyor';
+      const s = data[key];
+
+      document.title = s.title + ' — Student Project | ELTRION TECH';
+      document.getElementById('stCrumb').textContent = s.title;
+      document.getElementById('stCat').textContent = s.cat;
+      document.getElementById('stDiff').textContent = s.diff;
+      document.getElementById('stDur').textContent = s.dur;
+      document.getElementById('stTitle').textContent = s.title;
+      const formProj = document.getElementById('stFormProject');
+      if (formProj) formProj.value = s.title;
+      document.getElementById('stSummary').textContent = s.summary;
+      document.getElementById('metaCat').textContent = s.cat;
+      document.getElementById('metaDiff').textContent = s.diff;
+      document.getElementById('metaDur').textContent = s.dur;
+      const stImgMap={'plc-conveyor':'assets/images/students/student-plc.jpg','vfd-speed':'assets/images/students/student-vfd.jpg','panel-trainer':'assets/images/students/student-vfd.jpg','ats-sim':'assets/images/students/student-vfd.jpg','psu-bench':'assets/images/students/student-pcb.jpg','pcb-sensor':'assets/images/students/student-pcb.jpg','stm32-motor':'assets/images/students/student-pcb.jpg','rfid-access':'assets/images/students/student-iot.jpg','iot-energy':'assets/images/students/student-iot.jpg','smart-irrigation':'assets/images/students/student-iot.jpg','vibration-monitor':'assets/images/students/student-iot.jpg','pick-place-arm':'assets/images/students/student-robotics.jpg'};const stImgEl=document.getElementById('stImg');if(stImgEl){stImgEl.src=stImgMap[key]||stImgMap['plc-conveyor'];stImgEl.alt=s.title+' student project';}
+      document.getElementById('stOverview').textContent = s.overview;
+
+      document.getElementById('stFlow').innerHTML = s.flow.map((step, i) => {
+        const arrow = i < s.flow.length - 1
+          ? '<div class="col-md-auto d-none d-md-block"><i class="bi bi-arrow-right fs-4 text-electric" aria-hidden="true"></i></div>'
+          : '';
+        return '<div class="col-md"><div class="p-3 rounded-3 border bg-industrial fw-bold small">' + step + '</div></div>' + arrow;
+      }).join('');
+
+      document.getElementById('stBom').innerHTML = s.bom
+        .map(([n, sub, role]) => '<tr><td class="fw-semibold">' + n + '</td><td><span class="badge bg-navy text-cyan-accent">' + sub + '</span></td><td>' + role + '</td></tr>')
+        .join('');
+
+      document.getElementById('stOutcomes').innerHTML = s.outcomes
+        .map((o) => '<li class="mb-2 d-flex gap-2"><i class="bi bi-check-circle-fill text-electric mt-1" aria-hidden="true"></i><span>' + o + '</span></li>')
+        .join('');
+
+      document.getElementById('stTimeline').innerHTML = s.timeline
+        .map(([wk, title, desc]) => '<div class="p-3 border rounded-3 bg-industrial d-flex flex-column flex-md-row gap-3 align-items-md-center"><span class="badge bg-navy text-cyan-accent px-3 py-2 align-self-start">' + wk + '</span><div><strong>' + title + '</strong><div class="small">' + desc + '</div></div></div>')
+        .join('');
+
+      const relKeys = Object.keys(data).filter((k) => k !== key).slice(0, 3);
+      document.getElementById('stRelated').innerHTML = relKeys.map((k) => {
+        const r = data[k];
+        return '<div class="col-md-4"><article class="card-industrial p-4 d-flex flex-column h-100">' +
+          '<div class="d-flex justify-content-between align-items-center mb-2"><span class="badge bg-navy text-cyan-accent">' + r.cat + '</span><span class="small fw-bold">' + r.diff + '</span></div>' +
+          '<h3 class="h6 mb-2">' + r.title + '</h3>' +
+          '<p class="small mb-3 flex-grow-1">' + r.summary + '</p>' +
+          '<a href="student-project-details.html?id=' + k + '" class="fw-bold mt-auto">View Project Plan <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>' +
+          '</article></div>';
+      }).join('');
+    })();
+  </script>
+</body>
+</html>
